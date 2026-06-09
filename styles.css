@@ -1,0 +1,50 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body{
+  background-image: url(https://i.pinimg.com/736x/9b/be/3f/9bbe3f137aad3731309e0f7962546c17.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-content: center;
+  justify-content: center;
+}
+main{
+  width:650px;
+  height: auto;
+  border: 2px solid white;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin: 200px;
+  padding: 50px;
+}
+.container-search{
+  padding: 50px;
+  background-color: rgba(255, 255, 255, 0.406);
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 1.5px;
+  margin-bottom: 20px;
+}
+#weather-search{
+  background-color: transparent;
+  padding: 5px;
+  border: 1px solid black;
+  border-radius: 1.5px;
+}
+#weather-search::placeholder{
+color: black;
+}
+#btn-search{
+  background-color: transparent;
+  border: 1px solid black;
+  border-radius: 1.5px;
+}
